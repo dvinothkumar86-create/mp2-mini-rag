@@ -1,0 +1,43 @@
+
+  Validating 2 questions from predefined_questions.jsonl…
+
+  ✓ q1_red_headed_league_assistant
+      Q: Who was the assistant working at Jabez Wilson's pawnshop, and what was his real identity?
+      Cited: 01_red_headed_league.txt
+      Expected: 01_red_headed_league.txt
+      Facts matched: 3/5
+      Latency: 5016ms
+
+  ✓ q2_speckled_band_murder_weapon
+      Q: What killed Julia Stoner at Stoke Moran, and how was the method discovered?
+      Cited: 02_speckled_band.txt
+      Expected: 02_speckled_band.txt
+      Facts matched: 6/6
+      Latency: 5456ms
+
+  Source-match: 2/2
+
+  Validating 3 questions from learner_questions.jsonl…
+
+  ✓ lq1
+      Q: In 'The Adventure of the Blue Carbuncle,' where was the blue carbuncle found?
+      Cited: 03_blue_carbuncle.txt
+      Expected: 03_blue_carbuncle.txt
+      Facts matched: 2/2
+      Latency: 3769ms
+
+  ✓ lq2
+      Q: In 'The Engineer's Thumb,' what machine was Victor Hatherley asked to inspect, and what injury did he suffer?
+      Cited: 04_engineers_thumb.txt
+      Expected: 04_engineers_thumb.txt
+      Facts matched: 2/2
+      Latency: 4203ms
+
+  ✓ lq3
+      Q: In 'A Scandal in Bohemia,' what did the King ask Holmes to recover from Irene Adler?
+      Cited: 05_scandal_in_bohemia.txt
+      Expected: 05_scandal_in_bohemia.txt
+      Facts matched: 2/2
+      Latency: 4034ms
+
+  Source-match: 3/3

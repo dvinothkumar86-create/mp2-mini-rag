@@ -1,0 +1,3 @@
+{"id":"lq1","question":"In 'The Adventure of the Blue Carbuncle,' where was the blue carbuncle found?","expected_source":"03_blue_carbuncle.txt","expected_facts":["goose","blue carbuncle"]}
+{"id":"lq2","question":"In 'The Engineer's Thumb,' what machine was Victor Hatherley asked to inspect, and what injury did he suffer?","expected_source":"04_engineers_thumb.txt","expected_facts":["hydraulic press","thumb"]}
+{"id":"lq3","question":"In 'A Scandal in Bohemia,' what did the King ask Holmes to recover from Irene Adler?","expected_source":"05_scandal_in_bohemia.txt","expected_facts":["photograph","Irene Adler"]}
